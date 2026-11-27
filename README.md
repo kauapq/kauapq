@@ -1,16 +1,13 @@
-## Hi there 👋
+<h1>Olá meu nome é Kauã bem vindo ao hithub</h1>
 
-<!--
-**kauapq/kauapq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
+### interesses
 Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🐎 Gosto de equinos.
+- 🐄 Gosto de bovinos.
+- ⚽️ Gosto de joga bola.
+- 🤔 Sou desconfiado.
+- 💬 Gosto de interagir com amigos.
+- 🚗 Sou muito bao no piloto de carro.
+- 😄 Sorridente.
+- ⚡ Animado.
